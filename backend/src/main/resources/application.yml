@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/skillspring?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+    username: skillspring_user
+    password: Abcd@1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+app:
+  jwt:
+    secret: "replace-this-development-secret-with-a-long-random-value-123456"
+    expiration-ms: 86400000
